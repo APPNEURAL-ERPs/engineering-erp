@@ -1,3 +1,3 @@
-# Intellistra-Engineering
+# engineering-erp
 
 Engineering ERP — powered by APPNEURAL
